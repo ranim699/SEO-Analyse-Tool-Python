@@ -1,0 +1,33 @@
+# SEO Analyzer Requirements
+# Core dependencies for SEO and Meta Tags Analyzer with Tkinter GUI
+
+# Web scraping and HTTP requests
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# HTML parsing support
+lxml>=4.9.0
+
+# URL parsing and validation (part of standard library, but listing for clarity)
+# urllib3 is included with requests
+
+# Additional useful packages for enhanced functionality
+# Uncomment if you want to extend the analyzer
+
+# For better HTML parsing performance
+# html5lib>=1.1
+
+# For CSV export functionality (if you want to add CSV export)
+# pandas>=2.0.0
+
+# For more advanced URL validation
+# validators>=0.20.0
+
+# For enhanced networking and SSL handling
+certifi>=2023.0.0
+charset-normalizer>=3.0.0
+idna>=3.4
+urllib3>=2.0.0
+
+# Note: tkinter is included with Python standard library
+# No additional installation required for GUI components
